@@ -1,0 +1,19 @@
+# Dependencias
+node_modules/
+
+# Archivos generados
+dist/
+coverage/
+*.tsbuildinfo
+.eslintcache
+
+# Variables de entorno locales
+.env
+.env.*
+!.env.example
+
+# Registros
+*.log
+
+# Archivos de macOS
+.DS_Store
