@@ -2,4 +2,13 @@
 
 @theme {
   --font-sans: "DM Sans Variable", system-ui, sans-serif;
+  --color-paper: #f8f7fa;
+  --color-ink: #17233b;
+  --color-muted: #526079;
+  --color-brand: #214dba;
+  --color-brand-hover: #193d96;
+  --color-accent: #f8c649;
+  --color-line: #d5dce6;
+  --color-field: #64748b;
+  --color-decoration: #e5e1ee;
 }
