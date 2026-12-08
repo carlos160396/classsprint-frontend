@@ -11,4 +11,5 @@
   --color-line: #d5dce6;
   --color-field: #64748b;
   --color-decoration: #e5e1ee;
+  --shadow-sidebar: 0 0.125rem 0.5rem 0 rgba(47, 43, 61, 0.12);
 }
