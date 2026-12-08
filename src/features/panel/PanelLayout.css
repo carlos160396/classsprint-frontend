@@ -1,0 +1,43 @@
+.menu-movil[open] {
+    animation: menu-entrar 220ms ease-out both;
+  }
+  
+  .menu-movil[open]::backdrop {
+    background-color: rgb(23 35 59 / 25%);
+    animation: fondo-aparecer 220ms ease-out both;
+  }
+  
+  .menu-movil[data-cerrando] {
+    animation: menu-salir 180ms ease-in both;
+  }
+  
+  .menu-movil[data-cerrando]::backdrop {
+    animation: fondo-desaparecer 180ms ease-in both;
+  }
+  
+  @keyframes menu-entrar {
+    from { transform: translateX(-100%); }
+    to { transform: translateX(0); }
+  }
+  
+  @keyframes menu-salir {
+    from { transform: translateX(0); }
+    to { transform: translateX(-100%); }
+  }
+  
+  @keyframes fondo-aparecer {
+    from { opacity: 0; }
+    to { opacity: 1; }
+  }
+  
+  @keyframes fondo-desaparecer {
+    from { opacity: 1; }
+    to { opacity: 0; }
+  }
+  
+  @media (prefers-reduced-motion: reduce) {
+    .menu-movil[open],
+    .menu-movil[open]::backdrop {
+      animation-duration: 1ms;
+    }
+  }
